@@ -1,0 +1,32 @@
+{
+  "settings": { "reservePct": 0.30, "bufferMonths": 1 },
+  "people": [
+    { "name": "Founder A", "role": "Founder", "basis": "Equal", "hourly": 0, "retainer": 0, "deliverable": 0, "active": "Y" },
+    { "name": "Founder B", "role": "Founder", "basis": "Equal", "hourly": 0, "retainer": 0, "deliverable": 0, "active": "Y" },
+    { "name": "Founder C", "role": "Founder", "basis": "Equal", "hourly": 0, "retainer": 0, "deliverable": 0, "active": "Y" },
+    { "name": "Founder D", "role": "Founder", "basis": "Equal", "hourly": 0, "retainer": 0, "deliverable": 0, "active": "Y" },
+    { "name": "Ravi (Dev)", "role": "Contractor", "basis": "Hourly", "hourly": 600, "retainer": 0, "deliverable": 0, "active": "Y" },
+    { "name": "Meera (Design)", "role": "Contractor", "basis": "Retainer", "hourly": 0, "retainer": 40000, "deliverable": 0, "active": "Y" },
+    { "name": "Arjun (QA)", "role": "Contractor", "basis": "Per-deliverable", "hourly": 0, "retainer": 0, "deliverable": 5000, "active": "Y" }
+  ],
+  "projects": [
+    { "code": "CLT-001", "client": "Acme Corp", "type": "Retainer", "value": 200000, "status": "Active" },
+    { "code": "CLT-002", "client": "Beta Ltd", "type": "Project", "value": 150000, "status": "Active" }
+  ],
+  "workLog": [
+    { "date": "2026-06-30", "person": "Ravi (Dev)", "project": "CLT-001", "qty": 80, "approved": "Y" },
+    { "date": "2026-06-30", "person": "Meera (Design)", "project": "CLT-001", "qty": 1, "approved": "Y" },
+    { "date": "2026-06-30", "person": "Arjun (QA)", "project": "CLT-002", "qty": 6, "approved": "Y" },
+    { "date": "2026-07-31", "person": "Ravi (Dev)", "project": "CLT-001", "qty": 70, "approved": "Y" },
+    { "date": "2026-07-31", "person": "Meera (Design)", "project": "CLT-001", "qty": 1, "approved": "Y" }
+  ],
+  "revenue": [
+    { "date": "2026-06-15", "project": "CLT-001", "invoiced": 200000, "received": 200000 },
+    { "date": "2026-06-20", "project": "CLT-002", "invoiced": 150000, "received": 100000 },
+    { "date": "2026-07-15", "project": "CLT-001", "invoiced": 200000, "received": 200000 }
+  ],
+  "costs": [
+    { "date": "2026-06-30", "project": "CLT-001", "desc": "Cloud hosting", "amount": 10000 },
+    { "date": "2026-06-30", "project": "CLT-002", "desc": "Third-party API", "amount": 8000 }
+  ]
+}
